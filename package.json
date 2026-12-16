@@ -28,7 +28,7 @@
     "aws-sdk-client-mock": "^4",
     "c8": "^12",
     "chai": "^6",
-    "d2l-license-checker": "^8",
+    "d2l-license-checker": "^9",
     "editorconfig-checker": "^7",
     "eslint": "^9",
     "eslint-config-brightspace": "^4",
